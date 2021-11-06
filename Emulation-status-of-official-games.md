@@ -31,7 +31,7 @@
 | Hockey | ❔ |
 | Hydra | ❔ |
 | Ishido - The Way of the Stones | ❔ |
-| Jimmy Conners Tennis | ❔ |
+| Jimmy Connors' Tennis | ❔ |
 | Joust | ❔ |
 | Klax | ❔ |
 | Kung Food | ❔ |
@@ -45,7 +45,7 @@
 | Pac-Land | ❔ |
 | Paperboy | ❔ |
 | Pinball Jam | ❔ |
-| Pit Fighter - The Ultimate Competition | ❔ |
+| Pit-Fighter | ❔ |
 | Power Factor | ❔ |
 | Qix | ❔ |
 | Rampage | ❔ |
@@ -53,7 +53,7 @@
 | RoadBlasters | ❔ |
 | Robo-Squash | ❔ |
 | Robotron 2084 | ❔ |
-| Rygar - Legendary Warrior | ❔ |
+| Rygar | ❔ |
 | S.T.U.N. Runner | ❔ |
 | Scrapyard Dog | ❔ |
 | Shadow of the Beast | ❔ |
