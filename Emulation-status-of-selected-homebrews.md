@@ -14,7 +14,6 @@
 * 🟨 - works with glitches
 * 🟧 - errors make game unplayable
 * 🟥 - hangs / crashes
-* ❔ - not tested
 
 
  
