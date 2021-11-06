@@ -11,7 +11,6 @@
 | DEMO0006.O | 🟨 [#1](https://github.com/laoo/Felix/issues/1) |
 | T_TRIS.O | 🟥 [#19](https://github.com/laoo/Felix/issues/19) |
 
-* 🟩 - works OK
 * 🟨 - works with glitches
 * 🟧 - errors make game unplayable
 * 🟥 - hangs / crashes
