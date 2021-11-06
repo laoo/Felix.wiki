@@ -5,7 +5,7 @@
 | A Bug's Lynx | 🟨 [#18](https://github.com/laoo/Felix/issues/18) |
 | Berzerkoids | 🟧 [#20](https://github.com/laoo/Felix/issues/20) |
 | Bubble Trouble |🟥 [#21](https://github.com/laoo/Felix/issues/21) |
-| C-Gull | 🟥 [#21](https://github.com/laoo/Felix/issues/21) |
+| C-Gull | 🟥 [#22](https://github.com/laoo/Felix/issues/22) |
 | Chopper X | 🟨[#23](https://github.com/laoo/Felix/issues/23) 🟥[#24](https://github.com/laoo/Felix/issues/24) |
 | Conquest of Zow | 🟥 [#25](https://github.com/laoo/Felix/issues/25) |
 | DEMO0006.O | 🟨 [#1](https://github.com/laoo/Felix/issues/1) |
