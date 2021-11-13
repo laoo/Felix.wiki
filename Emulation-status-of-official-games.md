@@ -64,7 +64,7 @@
 | Super Skweek | ❔ |
 | Switchblade II | ❔ |
 | Todd's Adventure in Slime World | ❔ |
-| Toki | ❔ |
+| Toki | 🟩 0.4.6 |
 | Tournament Cyberball 2072 | ❔ |
 | Turbo Sub | ❔ |
 | Viking Child | ❔ |
