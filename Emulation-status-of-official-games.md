@@ -2,8 +2,8 @@
 
 | Title       |  Issues |
 | ----------- | --------|
-| APB - All Points Bulletin | 🟧 #52 |
-| Awesome Golf | 🟥 #55 | 
+| APB - All Points Bulletin | 🟧 [#52](https://github.com/laoo/Felix/issues/52) |
+| Awesome Golf | 🟥 [#55](https://github.com/laoo/Felix/issues/55) | 
 | Baseball Heroes | 🟩 0.4.7 |
 | Basketbrawl | 🟩 0.4.7 |
 | Batman Returns | 🟩 0.4.5 ❔ |
