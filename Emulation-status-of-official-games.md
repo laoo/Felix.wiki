@@ -2,7 +2,7 @@
 
 | Title       |  Issues |
 | ----------- | --------|
-| APB - All Points Bulletin | ❔ |
+| APB - All Points Bulletin | 🟧 #52 |
 | Awesome Golf | 🟥 #55 | 
 | Baseball Heroes | ❔ |
 | Basketbrawl | 🟩 0.4.7 |
@@ -18,23 +18,23 @@
 | Crystal Mines II | ❔ |
 | Desert Strike - Return to the Gulf | ❔ |
 | Dinolympics | ❔ |
-| Dirty Larry - Renegade Cop | ❔ |
+| Dirty Larry - Renegade Cop | 🟧 #53 |
 | Double Dragon | ❔ |
-| Dracula - The Undead | ❔ |
-| Electrocop | ❔ |
+| Dracula - The Undead | 🟧 #54 |
+| Electrocop | 🟩 0.4.7 |
 | European Soccer Challenge | ❔ |
 | Fidelity Ultimate Chess Challenge |❔ |
 | Gates of Zendocon, The | ❔ |
 | Gauntlet - The Third Encounter | 🟩 0.4.7 |
-| Gordo 106 - The Mutated Lab Monkey | ❔ |
-| Hard Drivin' | ❔ |
+| Gordo 106 - The Mutated Lab Monkey | 🟩 0.4.7 |
+| Hard Drivin' | 🟩 0.4.7 |
 | Hockey | ❔ |
-| Hydra | ❔ |
+| Hydra | 🟩 0.4.7 |
 | Ishido - The Way of the Stones | ❔ |
 | Jimmy Connors' Tennis | 🟥 #56 |
 | Joust | ❔ |
 | Klax | ❔ |
-| Kung Food | ❔ |
+| Kung Food | 🟩 0.4.7 |
 | Lemmings | ❔ |
 | Lynx Casino | ❔ |
 | Malibu Bikini Volleyball | 🟥 #57 |
@@ -44,18 +44,18 @@
 | Ninja Gaiden III - The Ancient Ship of Doom | ❔ |
 | Pac-Land | ❔ |
 | Paperboy | 🟩 0.4.7 |
-| Pinball Jam | ❔ |
+| Pinball Jam | 🟥 #48 |
 | Pit-Fighter | ❔ |
-| Power Factor | ❔ |
+| Power Factor | 🟥 #45 |
 | Qix | ❔ |
 | Rampage | ❔ |
 | Rampart | ❔ |
 | RoadBlasters | ❔ |
 | Robo-Squash | ❔ |
-| Robotron 2084 | ❔ |
+| Robotron 2084 | 🟥 #40 |
 | Rygar | ❔ |
 | S.T.U.N. Runner | ❔ |
-| Scrapyard Dog | ❔ |
+| Scrapyard Dog | 🟧 #50 |
 | Shadow of the Beast | ❔ |
 | Shanghai | 🟩 0.4.7 |
 | Steel Talons | ❔ |
