@@ -68,7 +68,7 @@
 | Toki | 🟩 0.4.6 |
 | Tournament Cyberball 2072 | 🟩 0.4.5 ❔ |
 | Turbo Sub | 🟧 [#60](https://github.com/laoo/Felix/issues/60) |
-| Viking Child | 🟨 [#62](https://github.com/laoo/Felix/issues/62) |
+| Viking Child | 🟨 0.4.5 [#62](https://github.com/laoo/Felix/issues/62) |
 | Warbirds | 🟩 0.4.5 ❔ |
 | World Class Soccer | 🟩 0.4.7 |
 | Xenophobe | 🟩 0.4.5 ❔ |
