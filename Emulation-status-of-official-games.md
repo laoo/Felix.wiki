@@ -4,17 +4,17 @@
 | ----------- | --------|
 | APB - All Points Bulletin | 🟧 #52 |
 | Awesome Golf | 🟥 #55 | 
-| Baseball Heroes | ❔ |
+| Baseball Heroes | 🟩 0.4.7 |
 | Basketbrawl | 🟩 0.4.7 |
 | Batman Returns | ❔ |
 | Battle Wheels | ❔ |
 | Battlezone 2000 | ❔ |
-| Bill & Ted's Excellent Adventure | ❔ |
+| Bill & Ted's Excellent Adventure | 🟩 0.4.7 |
 | Block Out | ❔ |
-| Blue Lightning | ❔ |
-| California Games | ❔ |
+| Blue Lightning | 🟩 0.4.7 |
+| California Games | 🟩 0.4.7 |
 | Checkered Flag | ❔ |
-| Chip's Challenge | ❔ |
+| Chip's Challenge | 🟩 0.4.7 |
 | Crystal Mines II | ❔ |
 | Desert Strike - Return to the Gulf | ❔ |
 | Dinolympics | ❔ |
