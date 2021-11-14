@@ -73,13 +73,13 @@
 | World Class Soccer | 🟩 0.4.7 |
 | Xenophobe | 🟩 0.4.5 ❔ |
 | Xybots | 🟧 [#61](https://github.com/laoo/Felix/issues/61) |
-| Zarlor Mercenary | 🟩 0.4.7 |
+| Zarlor Mercenary | 🟧 [#73](https://github.com/laoo/Felix/issues/73) |
 
 * 🟩 - works OK
 * 🟨 - works with glitches
 * 🟧 - errors make game unplayable
 * 🟥 - hangs / crashes
-* ❔ - not tested
+* ❔ - not tested / tested not enough
 
 
  
