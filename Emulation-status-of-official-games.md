@@ -3,9 +3,9 @@
 | Title       |  Issues |
 | ----------- | --------|
 | APB - All Points Bulletin | ❔ |
-| Awesome Golf | ❔ | 
+| Awesome Golf | 🟥 #55 | 
 | Baseball Heroes | ❔ |
-| Basketbrawl | ❔ |
+| Basketbrawl | 🟩 0.4.7 |
 | Batman Returns | ❔ |
 | Battle Wheels | ❔ |
 | Battlezone 2000 | ❔ |
@@ -25,25 +25,25 @@
 | European Soccer Challenge | ❔ |
 | Fidelity Ultimate Chess Challenge |❔ |
 | Gates of Zendocon, The | ❔ |
-| Gauntlet - The Third Encounter | ❔ |
+| Gauntlet - The Third Encounter | 🟩 0.4.7 |
 | Gordo 106 - The Mutated Lab Monkey | ❔ |
 | Hard Drivin' | ❔ |
 | Hockey | ❔ |
 | Hydra | ❔ |
 | Ishido - The Way of the Stones | ❔ |
-| Jimmy Connors' Tennis | ❔ |
+| Jimmy Connors' Tennis | 🟥 #56 |
 | Joust | ❔ |
 | Klax | ❔ |
 | Kung Food | ❔ |
 | Lemmings | ❔ |
 | Lynx Casino | ❔ |
-| Malibu Bikini Volleyball | ❔ |
+| Malibu Bikini Volleyball | 🟥 #57 |
 | Ms. Pac-Man | ❔ |
-| NFL Football | ❔ |
-| Ninja Gaiden | ❔ |
+| NFL Football | 🟩 0.4.7 |
+| Ninja Gaiden | 🟧 #58 |
 | Ninja Gaiden III - The Ancient Ship of Doom | ❔ |
 | Pac-Land | ❔ |
-| Paperboy | ❔ |
+| Paperboy | 🟩 0.4.7 |
 | Pinball Jam | ❔ |
 | Pit-Fighter | ❔ |
 | Power Factor | ❔ |
@@ -57,22 +57,22 @@
 | S.T.U.N. Runner | ❔ |
 | Scrapyard Dog | ❔ |
 | Shadow of the Beast | ❔ |
-| Shanghai | ❔ |
+| Shanghai | 🟩 0.4.7 |
 | Steel Talons | ❔ |
-| Super Asteroids & Missile Command | ❔ |
+| Super Asteroids & Missile Command | 🟩 0.4.7 |
 | Super Off-Road | ❔ |
 | Super Skweek | ❔ |
 | Switchblade II | ❔ |
 | Todd's Adventure in Slime World | ❔ |
 | Toki | 🟩 0.4.6 |
 | Tournament Cyberball 2072 | ❔ |
-| Turbo Sub | ❔ |
-| Viking Child | ❔ |
+| Turbo Sub | 🟧 #60 |
+| Viking Child | 🟨 #62 |
 | Warbirds | ❔ |
-| World Class Soccer | ❔ |
+| World Class Soccer | 🟩 0.4.7 |
 | Xenophobe | ❔ |
-| Xybots | ❔ |
-| Zarlor Mercenary | ❔ |
+| Xybots | 🟧 #61 |
+| Zarlor Mercenary | 🟩 0.4.7 |
 
 * 🟩 - works OK
 * 🟨 - works with glitches
