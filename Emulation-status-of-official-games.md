@@ -24,7 +24,7 @@
 | Dracula - The Undead | 🟧 [#54](https://github.com/laoo/Felix/issues/54) |
 | Electrocop | 🟩 0.4.7 |
 | European Soccer Challenge | 🟩 0.4.5 ❔ |
-| Fidelity Ultimate Chess Challenge |🟩0.4.5 ❔ |
+| Fidelity Ultimate Chess Challenge | 🟩0.4.5 ❔ |
 | Gates of Zendocon, The | 🟨 0.4.6 [#76](https://github.com/laoo/Felix/issues/76) |
 | Gauntlet - The Third Encounter | 🟩 0.4.7 |
 | Gordo 106 - The Mutated Lab Monkey | 🟩 0.4.7 |
