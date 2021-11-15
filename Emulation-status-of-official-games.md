@@ -36,7 +36,7 @@
 | Joust | 🟩 0.4.5 ❔ |
 | Klax | 🟩 0.4.5 ❔ |
 | Kung Food | 🟩 0.4.7 |
-| Lemmings | 🟩 0.4.5 ❔ |
+| Lemmings | 🟧 [#77](https://github.com/laoo/Felix/issues/77) |
 | Lynx Casino | 🟩 0.4.5 ❔ |
 | Malibu Bikini Volleyball | 🟩 0.4.7 |
 | Ms. Pac-Man | 🟩 0.4.5 ❔ |
