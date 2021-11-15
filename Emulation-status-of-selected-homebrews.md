@@ -4,7 +4,7 @@
 | ----------- | --------|
 | A Bug's Lynx | 🟨 [#18](https://github.com/laoo/Felix/issues/18) |
 | C-Gull | 🟥 [#22](https://github.com/laoo/Felix/issues/22) |
-| Chopper X | 🟨[#23](https://github.com/laoo/Felix/issues/23) 🟥[#24](https://github.com/laoo/Felix/issues/24) |
+| Chopper X | 🟨 [#23](https://github.com/laoo/Felix/issues/23) 🟥[#24](https://github.com/laoo/Felix/issues/24) |
 | Conquest of Zow | 🟥 [#25](https://github.com/laoo/Felix/issues/25) |
 | Lynx Quest | 🟨 [#78](https://github.com/laoo/Felix/issues/78)
 | Sky Raider | 🟨 [#79](https://github.com/laoo/Felix/issues/79) 🟥 [#80](https://github.com/laoo/Felix/issues/80)
