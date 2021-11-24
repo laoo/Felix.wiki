@@ -28,4 +28,19 @@ end
 
 Return value from trap function is either fed to CPU or written to destination, so `value` must be returned if trap function wish not to modify execution.
 
+## Example
+
+Inverting colors:
+
+```lua
+image = "DEMO0006.lyx"
+
+function invert( value )
+  return 255 - value;
+end
+
+for i = 0xa0,0xbf,1 do
+  mikey.w[i] = invert;
+end
+```
 
