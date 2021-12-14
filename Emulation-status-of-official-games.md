@@ -19,7 +19,7 @@
 | Crystal Mines II | 🟩 0.4.5 ❔ |
 | Desert Strike - Return to the Gulf | 🟩 0.4.5 ❔ |
 | Dinolympics | 🟩 0.4.5 ❔ |
-| Dirty Larry - Renegade Cop | 🟧 [#53](https://github.com/laoo/Felix/issues/53) |
+| Dirty Larry - Renegade Cop | 🟧 [#53](https://github.com/laoo/Felix/issues/53), [#88](https://github.com/laoo/Felix/issues/88)|
 | Double Dragon | 🟩 0.4.6 ❔ |
 | Dracula - The Undead | 🟩 0.5.0 |
 | Electrocop | 🟩 0.4.7 |
@@ -65,7 +65,7 @@
 | Super Skweek | 🟩 0.4.5 ❔ |
 | Switchblade II | 🟩 0.4.5 ❔ |
 | Todd's Adventure in Slime World | 🟩 0.4.5 ❔ |
-| Toki | 🟩 0.4.6 |
+| Toki | 🟩 0.4.6/🟧 0.5.0 [#88](https://github.com/laoo/Felix/issues/88) |
 | Tournament Cyberball 2072 | 🟩 0.4.5 ❔ |
 | Turbo Sub | 🟩 0.5.0 |
 | Viking Child | 🟨 0.4.5 [#62](https://github.com/laoo/Felix/issues/62) |
