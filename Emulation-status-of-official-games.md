@@ -47,7 +47,7 @@
 | Paperboy | 🟩 0.4.7 |
 | Pinball Jam | 🟥 [#48](https://github.com/laoo/Felix/issues/48) |
 | Pit-Fighter | 🟩 0.4.5 ❔ |
-| Power Factor | 🟥 [#45](https://github.com/laoo/Felix/issues/45) |
+| Power Factor | 🟩 0.5.0 |
 | Qix | 🟩 0.4.5 ❔ |
 | Rampage | 🟩 0.4.5 ❔ |
 | Rampart | 🟩 0.5.0 |
