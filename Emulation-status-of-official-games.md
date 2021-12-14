@@ -2,7 +2,7 @@
 
 | Title       |  Issues |
 | ----------- | --------|
-| APB - All Points Bulletin | 🟧 [#52](https://github.com/laoo/Felix/issues/52) |
+| APB - All Points Bulletin | 🟩 0.5.0 |
 | Awesome Golf | 🟥 [#55](https://github.com/laoo/Felix/issues/55) | 
 | Baseball Heroes | 🟩 0.4.7 |
 | Basketbrawl | 🟩 0.4.7 |
@@ -12,7 +12,7 @@
 | Bill & Ted's Excellent Adventure | 🟩 0.4.7 |
 | Block Out | 🟩 0.4.5 ❔ |
 | Blue Lightning | 🟩 0.4.7 |
-| Bouble Trouble | 🟨 0.4.7 [#31](https://github.com/laoo/Felix/issues/31) |
+| Bouble Trouble | 🟩 0.5.0 |
 | California Games | 🟩 0.4.7 |
 | Checkered Flag | 🟩 0.4.5 ❔ |
 | Chip's Challenge | 🟩 0.4.7 |
@@ -41,7 +41,7 @@
 | Malibu Bikini Volleyball | 🟩 0.4.7 |
 | Ms. Pac-Man | 🟩 0.4.5 ❔ |
 | NFL Football | 🟩 0.4.7 |
-| Ninja Gaiden | 🟧 [#58](https://github.com/laoo/Felix/issues/58) |
+| Ninja Gaiden | 🟩 0.5.0 |
 | Ninja Gaiden III - The Ancient Ship of Doom | 🟩 0.4.5 ❔ |
 | Pac-Land | 🟩 0.4.5 ❔ |
 | Paperboy | 🟩 0.4.7 |
@@ -67,13 +67,13 @@
 | Todd's Adventure in Slime World | 🟩 0.4.5 ❔ |
 | Toki | 🟩 0.4.6 |
 | Tournament Cyberball 2072 | 🟩 0.4.5 ❔ |
-| Turbo Sub | 🟧 [#60](https://github.com/laoo/Felix/issues/60) |
+| Turbo Sub | 🟩 0.5.0 |
 | Viking Child | 🟨 0.4.5 [#62](https://github.com/laoo/Felix/issues/62) |
 | Warbirds | 🟩 0.4.5 ❔ |
 | World Class Soccer | 🟩 0.4.7 |
 | Xenophobe | 🟩 0.4.5 ❔ |
-| Xybots | 🟧 [#61](https://github.com/laoo/Felix/issues/61) |
-| Zarlor Mercenary | 🟧 [#73](https://github.com/laoo/Felix/issues/73) |
+| Xybots | 🟩 0.5.0 |
+| Zarlor Mercenary | 🟩 0.5.0 |
 
 * 🟩 - works OK
 * 🟨 - works with glitches
