@@ -2,7 +2,7 @@
 
 | Title       |  Issues |
 | ----------- | --------|
-| Raiden      | 🟨/🟥 [#59] https://github.com/laoo/Felix/issues/59
+| Raiden      | 🟨/🟥 [#59](https://github.com/laoo/Felix/issues/59)
 
 * 🟩 - works OK
 * 🟨 - works with glitches
