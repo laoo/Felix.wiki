@@ -25,7 +25,7 @@
 | Electrocop | 🟩 0.4.7 |
 | European Soccer Challenge | 🟩 0.4.5 ❔ |
 | Fidelity Ultimate Chess Challenge | 🟩 0.4.5 ❔ |
-| Gates of Zendocon, The | 🟨 0.4.6 [#76](https://github.com/laoo/Felix/issues/76) |
+| Gates of Zendocon, The | 🟩 0.5.0 |
 | Gauntlet - The Third Encounter | 🟩 0.5.0 |
 | Gordo 106 - The Mutated Lab Monkey | 🟩 0.4.7 |
 | Hard Drivin' | 🟩 0.4.7 |
@@ -50,7 +50,7 @@
 | Power Factor | 🟥 [#45](https://github.com/laoo/Felix/issues/45) |
 | Qix | 🟩 0.4.5 ❔ |
 | Rampage | 🟩 0.4.5 ❔ |
-| Rampart | 🟨 0.4.5 ❔ [#75](https://github.com/laoo/Felix/issues/75) |
+| Rampart | 🟩 0.5.0 |
 | RoadBlasters | 🟩 0.4.5 ❔ |
 | Robo-Squash | 🟩 0.4.5 ❔ |
 | Robotron 2084 | 🟥 [#40](https://github.com/laoo/Felix/issues/40) |
