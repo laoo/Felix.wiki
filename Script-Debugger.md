@@ -1,10 +1,4 @@
-Felix can run lua scripts. It must define some variables and can use some predefined ones.
-
-## Required variables to set
-
-### `image`
-
-String variable named `image` must contain a path to cartridge image.
+Felix can run lua scripts accompanied with *.lnx, *.lyx or *.o file with additional .lua suffix (i.e. test.o should have test.o.lua file). It must define some variables and can use some predefined ones.
 
 ## Predefined variables
 
