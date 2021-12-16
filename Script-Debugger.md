@@ -27,8 +27,6 @@ Return value from trap function is either fed to CPU or written to destination, 
 Inverting colors:
 
 ```lua
-image = "DEMO0006.lyx"
-
 function invert( value )
   return 255 - value;
 end
