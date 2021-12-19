@@ -26,6 +26,20 @@ end
 
 Return value from trap function is either fed to CPU or written to destination, so `value` must be returned if trap function wish not to modify execution.
 
+## Functions callable from callback
+
+### `traceOn()`
+
+Turns tracing on from current instruction
+
+### `traceOff()`
+
+Turns tracing off including current instruction
+
+### `traceCurrent()`
+
+Writes to log only instruction that triggered current callback
+
 ## Example
 
 Inverting colors:
