@@ -24,7 +24,7 @@ end
 * Write trap is called when CPU is about to writing `value` to memory location `address`
 * Execute trap is called after reading opcode `value` from memory location `address` and before fetching it by CPU
 
-Return value from trap function is either fed to CPU or written to destination, so `value` must be returned if trap function wish not to modify execution.
+Return value from trap function is **obligatory** and is either fed to CPU or written to destination, so `value` must be returned if trap function wish not to modify execution.
 
 ## Functions callable from callback
 
