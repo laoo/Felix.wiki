@@ -2,6 +2,10 @@ Felix can run lua scripts accompanied with *.lnx, *.lyx or *.o file with additio
 
 ## Predefined variables
 
+### `cpu.a`, `cpu.x`, `cpu.y`
+
+CPU registers that can be read or written
+
 ### `ram`, `rom`, `mikey`, `suzy`
 
 When used from callback while emulator is running it acts as array of emulated RAM, ROM, Mikey registers and Suzy registers respectively. Can be read and written.
