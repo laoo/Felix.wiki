@@ -40,9 +40,20 @@ Turns tracing off including current instruction
 
 Writes to log only instruction that triggered current callback
 
-## Example
+## Examples
 
-Inverting colors:
+### Enable logging from address 0x200
+
+```lua
+log = "trace.log";
+
+ram.x[0x200] = function( value )
+  traceOn();
+  return value;
+end
+```
+
+### Inverting colors:
 
 ```lua
 function invert( value )
