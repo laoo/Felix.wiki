@@ -2,6 +2,10 @@ Felix can run lua scripts accompanied with *.lnx, *.lyx or *.o file with additio
 
 ## Predefined variables
 
+### `cpu.pc`
+
+CPU registers that can read
+
 ### `cpu.a`, `cpu.x`, `cpu.y`
 
 CPU registers that can be read or written
