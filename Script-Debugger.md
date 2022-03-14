@@ -40,6 +40,10 @@ Turns tracing off including current instruction
 
 Writes to log only instruction that triggered current callback
 
+### `trap()` / `brk()`
+
+Breaks execution
+
 ## Examples
 
 ### Enable logging from address 0x200
