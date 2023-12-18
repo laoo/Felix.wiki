@@ -44,6 +44,10 @@ Turns tracing off including current instruction
 
 Writes to log only instruction that triggered current callback
 
+### `traceNextCount( count )`
+
+Writes to log next count instructions from the instruction that triggered current callback
+
 ### `trap()` / `brk()`
 
 Breaks execution
