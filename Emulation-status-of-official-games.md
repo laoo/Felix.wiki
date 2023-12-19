@@ -45,7 +45,7 @@
 | Ninja Gaiden III - The Ancient Ship of Doom | 🟩 0.4.5 ❔ |
 | Pac-Land | 🟩 0.4.5 ❔ |
 | Paperboy | 🟩 0.4.7 |
-| Pinball Jam | 🟥 [#48](https://github.com/laoo/Felix/issues/48) |
+| Pinball Jam | 🟩 0.5.0 (186) |
 | Pit-Fighter | 🟩 0.4.5 ❔ |
 | Power Factor | 🟩 0.5.0 |
 | Qix | 🟩 0.4.5 ❔ |
