@@ -53,7 +53,7 @@
 | Rampart | 🟩 0.5.0 |
 | RoadBlasters | 🟩 0.4.5 ❔ |
 | Robo-Squash | 🟩 0.4.5 ❔ |
-| Robotron 2084 | 🟥 [#40](https://github.com/laoo/Felix/issues/40) |
+| Robotron 2084 | 🟩 0.5.0 (186)  |
 | Rygar | 🟩 0.4.5 ❔ |
 | S.T.U.N. Runner | 🟩 0.4.5 ❔ |
 | Scrapyard Dog | 🟧 [#50](https://github.com/laoo/Felix/issues/50) |
