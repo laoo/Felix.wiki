@@ -5,7 +5,7 @@
 | A Bug's Lynx | 🟨 [#18](https://github.com/laoo/Felix/issues/18) |
 | C-Gull | 🟥 [#22](https://github.com/laoo/Felix/issues/22) |
 | Centipede (prototype)  | 🟧 [#88](https://github.com/laoo/Felix/issues/88)
-| Chopper X | 🟨 [#23](https://github.com/laoo/Felix/issues/23) 🟥[#24](https://github.com/laoo/Felix/issues/24) |
+| Chopper X |  🟩 0.6.0 |
 | Conquest of Zow | 🟥 [#25](https://github.com/laoo/Felix/issues/25) |
 | Lynx Quest | 🟨 [#78](https://github.com/laoo/Felix/issues/78)
 | Raiden      | 🟨/🟥 [#59](https://github.com/laoo/Felix/issues/59)
