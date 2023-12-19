@@ -19,7 +19,7 @@
 | Crystal Mines II | 🟩 0.4.5 ❔ |
 | Desert Strike - Return to the Gulf | 🟩 0.4.5 ❔ |
 | Dinolympics | 🟩 0.4.5 ❔ |
-| Dirty Larry - Renegade Cop | 🟧 [#53](https://github.com/laoo/Felix/issues/53), [#88](https://github.com/laoo/Felix/issues/88)|
+| Dirty Larry - Renegade Cop | 🟩 0.5.0 (186) |
 | Double Dragon | 🟩 0.4.6 ❔ |
 | Dracula - The Undead | 🟩 0.5.0 |
 | Electrocop | 🟩 0.4.7 |
