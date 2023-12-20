@@ -26,7 +26,7 @@
 | European Soccer Challenge | 🟩 0.4.5 ❔ |
 | Fidelity Ultimate Chess Challenge | 🟩 0.4.5 ❔ |
 | Gates of Zendocon, The | 🟩 0.5.0 |
-| Gauntlet - The Third Encounter | 🟩 0.5.0 |
+| Gauntlet - The Third Encounter | 🟥 0.6.0 (https://github.com/laoo/Felix/issues/125) |
 | Gordo 106 - The Mutated Lab Monkey | 🟩 0.4.7 |
 | Hard Drivin' | 🟩 0.4.7 |
 | Hockey | 🟩 0.4.5 ❔ |
